@@ -1,5 +1,17 @@
 [
   {
+    "id": 54,
+    "year": 2026,
+    "month": 12,
+    "yearLabel": "2026",
+    "type": "review",
+    "title": "Microbial intraspecies heterogeneity resolved by single-cell technologies",
+    "authors": "<strong>Guan X.</strong>#, <strong>Wu Z.</strong>#, <strong>Chen Y.</strong>*",
+    "journal": "Biotechnol Adv",
+    "doi": "10.1016/j.biotechadv.2026.109119",
+    "published_online": "2026-12-01"
+  }, 
+  {
     "id": 53,
     "year": 2026,
     "month": 11,
