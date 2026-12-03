@@ -180,6 +180,7 @@ const researchContent = {
           <tr>
               <th class="period-column">Period</th>
               <th class="program-column">Program</th>
+              <th class="investigator-column">Investigator</th>
               <th class="amount-column">Amount</th>
           </tr>
           </thead>
@@ -187,6 +188,7 @@ const researchContent = {
           <tr v-for="(grant, index) in grantsData" :key="index">
               <td class="period">{{ grant.period }}</td>
               <td class="program">{{ grant.program }}</td>
+              <td class="investigator">{{ grant.investigator }}</td>
               <td class="amount">{{ grant.amount }}</td>
           </tr>
           </tbody>
@@ -409,7 +411,12 @@ const researchContent = {
 }
 
 .program-column {
-  width: 60%;
+  width: 40%;
+}
+
+.investigator-column {
+  width: 20%;
+  text-align: right;
 }
 
 .amount-column {
@@ -427,6 +434,11 @@ const researchContent = {
 }
 
 .amount {
+  font-weight: 500;
+  color: #2c3e50;
+}
+
+.nvestigator {
   font-weight: 500;
   color: #2c3e50;
 }
