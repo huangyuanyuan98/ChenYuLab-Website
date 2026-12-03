@@ -386,7 +386,7 @@ const researchContent = {
   background-color: #f8f9fa;
   color: #2c3e50;
   font-weight: 600;
-  text-align: left;
+  text-align: center;
   padding: 1rem;
   border-bottom: 2px solid #eaeaea;
 }
@@ -394,6 +394,7 @@ const researchContent = {
 .grants-table td {
   padding: 1rem;
   border-bottom: 1px solid #eaeaea;
+  text-align: center;
   vertical-align: top;
 }
 
@@ -416,12 +417,10 @@ const researchContent = {
 
 .investigator-column {
   width: 20%;
-  text-align: right;
 }
 
 .amount-column {
   width: 20%;
-  text-align: right;
 }
 
 .period {
@@ -438,7 +437,7 @@ const researchContent = {
   color: #2c3e50;
 }
 
-.nvestigator {
+.investigator {
   font-weight: 500;
   color: #2c3e50;
 }
